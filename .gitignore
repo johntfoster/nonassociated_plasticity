@@ -26,3 +26,9 @@ __pycache__/
 
 # Machine-specific editor workspace
 /nonassociated_plasticity.code-workspace
+/.agent-runtime/
+/.claude/skills/
+/.agents/skills/
+/.github/skills/
+/.opencode/skills/
+/.codex/skills/
